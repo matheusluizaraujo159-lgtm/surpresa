@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Nós dois ❤️</title>
+<style>
+body {
+    text-align: center;
+    font-family: Arial;
+    background-color: #ffe6f0;
+}
+#conteudo {
+    display: none;
+    margin-top: 20px;
+}
+img {
+    width: 250px;
+    border-radius: 15px;
+}
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    background-color: #ff4d88;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<h1>Tenho uma surpresa pra você ❤️</h1>
+
+<button onclick="mostrar()">Clique aqui</button>
+
+<div id="conteudo">
+    <h2>Estamos juntos há:</h2>
+    <p id="tempo"></p>
+    <img src="foto.jpg" alt="Nossa foto">
+</div>
+
+<script>
+function mostrar() {
+    document.getElementById("conteudo").style.display = "block";
+}
+
+function calcularTempo() {
+    const dataInicio = new Date("2024-06-01"); // COLOCA A DATA QUE VOCÊS COMEÇARAM
+    const agora = new Date();
+    const diferenca = agora - dataInicio;
+
+    const dias = Math.floor(diferenca / (1000 * 60 * 60 * 24));
+    document.getElementById("tempo").innerHTML = dias + " dias ❤️";
+}
+
+calcularTempo();
+</script>
+
+</body>
+</html>
